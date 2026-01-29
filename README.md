@@ -11,3 +11,14 @@ This repository will contain:
 
 Start Date: 2026
 Goal: Become an AI Engineer
+
+
+
+
+## Learning Log
+
+### Day 0
+- Learned what AI is
+- Learned what Machine Learning is
+- Watched first Neural Network video
+- Created GitHub profile and repositories
